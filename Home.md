@@ -15,3 +15,8 @@ Total time taken for REST - 4473 milli seconds
 
 This difference is not significant if you consider the benefits of REST. 
 
+I also created a [new test](https://github.com/vijayakrishnamr/grpcvsrest/tree/measureprotocolperformance) without any action at database level. 
+Performance:
+gRPC: 2751 ms
+REST: 3603 ms
+Performance gain of 851 ms is not significant enough to influence your design decisions.
