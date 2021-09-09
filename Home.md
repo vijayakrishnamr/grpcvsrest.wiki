@@ -13,7 +13,11 @@ Total time taken for gRPC - 3223 milli seconds
 
 Total time taken for REST - 4473 milli seconds
 
-This difference is not significant if you consider the benefits of REST. 
+This difference is not significant if you are using dotnet 5.0 if you consider the benefits of REST. 
+
+For dotnet 3.1 
+gRPC: 3199 ms
+REST: 10374 ms
 
 I also created a [new test](https://github.com/vijayakrishnamr/grpcvsrest/tree/measureprotocolperformance) without any action at database level. 
 Performance:
